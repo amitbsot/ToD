@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Heebo', 'Inter', system-ui, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #F7F9FC;
+    color: #1C2B3A;
+  }
+
+  :focus-visible {
+    outline: 2px solid #397DB8;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+.font-latin {
+  font-family: 'Inter', 'Heebo', sans-serif;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(168, 206, 233, 0.45);
+}
+
+.studio-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(23, 59, 96, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 59, 96, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
